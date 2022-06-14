@@ -12,4 +12,3 @@ URL | Verb | Payload | Note
 /api/sneakers/:sneakerId | GET |   | Retrieve a sneaker info, regardless of ownership
 /api/customers/:id/sneakers | DELETE |   | Deletes specific customer’s sneakers
 
-</div></b>
