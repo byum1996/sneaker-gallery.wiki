@@ -1,5 +1,5 @@
 
-URL | Verb | Payload | Note
+Route | Verb | Payload | Note
 -- | -- | -- | --
 /api/customers | POST | `{    Email,    phoneNumber,    name} `| Creates a new customer
 /api/customers/:id | GET |   | Retrieves customer info
