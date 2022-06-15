@@ -3,7 +3,7 @@ Route | Verb | Payload | Note
 -- | -- | -- | --
 /api/customers | POST | `{    Email,    phoneNumber,    name} `| Creates a new customer
 /api/customers/:id | GET |   | Retrieves customer info
-/api/customers/:id | POST | `{    phoneNumber,   name}` | Updates a customer info
+/api/customers/:id | PUT | `{    phoneNumber,   name}` | Updates a customer info
 /api/customers/:id | DELETE |   | Deletes the customer
 /api/customers | GET |   | Get all customers
 /api/customers/:id/sneakers | GET |   | Get sneaker collection for a customer
