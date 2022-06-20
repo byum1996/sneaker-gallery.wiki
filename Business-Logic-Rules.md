@@ -4,4 +4,4 @@
 * Customers can use real name or alias when registering
 * Users must be connected to internet to view gallery
 * Customers must have at least one sneaker in gallery, otherwise they will be deleted
-* Customers must provide own picture of sneaker when submitting to gallery, otherwise generic stock photo of sneaker will be used
+* Customers may provide own picture of sneaker when submitting to gallery, otherwise generic stock photo of sneaker will be used
